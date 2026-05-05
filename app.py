@@ -148,6 +148,13 @@ if rec == "BUY":
 else:
     st.warning(f"## Recommendation: {explanation['headline']}")
 
+st.markdown(
+    "<div style='text-align: center; color: #888; font-size: 0.9rem; "
+    "margin-top: 0.5rem;'>↓ Scroll down for the full explanation, "
+    "analytics, and charts</div>",
+    unsafe_allow_html=True,
+)
+
 # ---------- Three-level explanation ----------
 st.markdown("### Explanation")
 c1, c2, c3 = st.columns(3)

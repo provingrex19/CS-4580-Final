@@ -33,12 +33,6 @@ streamlit run app.py
 ```
 Set holdings, ticker, and risk tolerance in the sidebar, then click *Analyze*.
 
-**Notebook (graded artifact):**
-```bash
-jupyter notebook hw6.ipynb
-```
-Includes two worked examples (medium-vs-low risk tolerance on the same trade).
-
 **Programmatic:**
 ```python
 import portfolio_advisor as pa
@@ -92,10 +86,9 @@ portfolio_advisor/
 ├── recommend.py     # decision flow: veto → optimize → does it improve?
 └── explain.py       # 3-level plain-English explanation
 app.py               # Streamlit dashboard
-hw6.ipynb            # graded notebook with two worked examples
 ```
 
-The dashboard and notebook share the same `recommend()` / `explain()` API — no logic is duplicated in the UI.
+The dashboard and the Python API share the same `recommend()` / `explain()` calls — no logic is duplicated in the UI.
 
 ## How explainability works
 

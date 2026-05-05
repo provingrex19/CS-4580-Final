@@ -3,7 +3,22 @@ Portfolio-Aware Stock Evaluation & Position Sizing
 
 Names: Arya Bhushan and Shaunak Pandey
 
-**Live dashboard:** https://cs-4580-final-g4k2vgbaysyjwvb7inb6gm.streamlit.app/
+**LIVE DASHBOARD LINK:** https://cs-4580-final-g4k2vgbaysyjwvb7inb6gm.streamlit.app/
+
+To run the dashboard locally instead:
+
+```bash
+git clone https://github.com/provingrex19/CS-4580-Final.git
+cd CS-4580-Final
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+The local dashboard opens at `http://localhost:8501` and is identical to
+the deployed version. (Activation command above is for macOS / Linux;
+on Windows use `.venv\Scripts\activate` instead.)
 
 ## Files Submitted
 

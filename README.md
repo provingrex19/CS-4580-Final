@@ -16,10 +16,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The local dashboard opens at `http://localhost:8501` and is identical to
-the deployed version. (Activation command above is for macOS / Linux;
-on Windows use `.venv\Scripts\activate` instead.)
-
 ## Files Submitted
 
 - **README.md** (this file) — describes the program and explains the logic

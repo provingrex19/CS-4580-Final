@@ -3,10 +3,11 @@ Portfolio-Aware Stock Evaluation & Position Sizing
 
 Names: Arya Bhushan and Shaunak Pandey
 
+**Live dashboard:** https://cs-4580-final-g4k2vgbaysyjwvb7inb6gm.streamlit.app/
+
 ## Files Submitted
 
-
-- **writeup.md** — Describes the program, and explains logic
+- **README.md** (this file) — describes the program and explains the logic
 - **portfolio_advisor/** — Python package with all the system's logic. Modules:
   - `data.py` — yfinance fetchers with LRU caching
   - `metrics.py` — CAPM expected return, beta, alpha, Sharpe, covariance
